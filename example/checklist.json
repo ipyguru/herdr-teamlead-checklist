@@ -1,0 +1,37 @@
+{
+  "space": "REPLACE_WITH_SPACE_ID",
+  "lead": "release-lead",
+  "title": "Prepare the release candidate",
+  "groups": [
+    {
+      "name": "Implementation",
+      "steps": [
+        {
+          "label": "Confirm scope",
+          "role": "analyst",
+          "state": "done"
+        },
+        {
+          "label": "Build candidate",
+          "role": "developer",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "name": "Verification",
+      "steps": [
+        {
+          "label": "Verify release notes",
+          "role": "reviewer",
+          "state": "active"
+        },
+        {
+          "label": "Accept candidate",
+          "role": "release-lead",
+          "state": "pending"
+        }
+      ]
+    }
+  ]
+}

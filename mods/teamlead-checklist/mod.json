@@ -1,0 +1,19 @@
+{
+  "title": "Team Lead Checklist",
+  "place": "right",
+  "size": 380,
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Team Lead Checklist",
+      "command": "mod.open",
+      "args": {
+        "name": "teamlead-checklist"
+      }
+    }
+  ],
+  "overlay": {
+    "width": 480,
+    "height": 310
+  }
+}

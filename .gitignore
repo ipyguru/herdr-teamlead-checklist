@@ -1,0 +1,4 @@
+.DS_Store
+# Generated locally by the Herdr mod checker.
+mods/*/gpui-kit.d.ts
+mods/*/jsconfig.json
